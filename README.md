@@ -1,5 +1,5 @@
 # sql_project_data_analyst
-#Introduction
+# Introduction
 📊 Dive into the data job market! Focusing on data analyst roles, this project explores 💰 top-paying jobs, 🔥 in-demand skills, and 📈 where high demand meets high salary in data analytics.
 
 🔍 SQL queries? Check them out here: project_sql folder
@@ -25,7 +25,7 @@ Git & GitHub: Essential for version control and sharing my SQL scripts and analy
 The Analysis
 Each query for this project aimed at investigating specific aspects of the data analyst job market. Here’s how I approached each question:
 
-1. Top Paying Data Analyst Jobs
+# 1. Top Paying Data Analyst Jobs
 To identify the highest-paying roles, I filtered data analyst positions by average yearly salary and location, focusing on remote jobs. This query highlights the high paying opportunities in the field.
 
 SELECT	
@@ -53,7 +53,7 @@ Diverse Employers: Companies like SmartAsset, Meta, and AT&T are among those off
 Job Title Variety: There's a high diversity in job titles, from Data Analyst to Director of Analytics, reflecting varied roles and specializations within data analytics.
 Top Paying Roles Bar graph visualizing the salary for the top 10 salaries for data analysts; ChatGPT generated this graph from my SQL query results
 
-2. Skills for Top Paying Jobs
+# 2. Skills for Top Paying Jobs
 To understand what skills are required for the top-paying jobs, I joined the job postings with the skills data, providing insights into what employers value for high-compensation roles.
 
 WITH top_paying_jobs AS (
@@ -89,7 +89,7 @@ Python follows closely with a bold count of 7.
 Tableau is also highly sought after, with a bold count of 6. Other skills like R, Snowflake, Pandas, and Excel show varying degrees of demand.
 Top Paying Skills Bar graph visualizing the count of skills for the top 10 paying jobs for data analysts; ChatGPT generated this graph from my SQL query results
 
-3. In-Demand Skills for Data Analysts
+# 3. In-Demand Skills for Data Analysts
 This query helped identify the skills most frequently requested in job postings, directing focus to areas with high demand.
 
 SELECT 
@@ -118,7 +118,7 @@ Tableau	3745
 Power BI	2609
 Table of the demand for the top 5 skills in data analyst job postings
 
-4. Skills Based on Salary
+# 4. Skills Based on Salary
 Exploring the average salaries associated with different skills revealed which skills are the highest paying.
 
 SELECT 
@@ -154,7 +154,7 @@ pandas	151,821
 elasticsearch	145,000
 Table of the average salary for the top 10 paying skills for data analysts
 
-5. Most Optimal Skills to Learn
+# 5. Most Optimal Skills to Learn
 Combining insights from demand and salary data, this query aimed to pinpoint skills that are both in high demand and have high salaries, offering a strategic focus for skill development.
 
 SELECT 
